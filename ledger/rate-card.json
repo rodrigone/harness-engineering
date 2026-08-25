@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "reporting": {
+    "timezone": "America/Sao_Paulo",
+    "base_currency": "USD"
+  },
+  "cache_policy": {
+    "write_5m_multiplier": "1.25",
+    "write_1h_multiplier": "2.0",
+    "read_multiplier": "0.1"
+  },
+  "service_tier_multipliers": {
+    "standard": "1",
+    "batch": "0.5"
+  },
+  "surfaces": {
+    "declared": ["chat", "code", "cowork"],
+    "exact": {
+      "cli": "code",
+      "cli_flag": "code",
+      "claude": "code",
+      "vscode": "code",
+      "jetbrains": "code",
+      "sdk": "code",
+      "mcp": "code"
+    },
+    "prefix": {
+      "remote_": "code",
+      "cowork": "cowork"
+    }
+  },
+  "exchange_rates": [
+    {
+      "quote": "BRL",
+      "rate": "5.40",
+      "as_of": "2026-08-25",
+      "source": "owner-maintained placeholder; replace with your own quote"
+    }
+  ],
+  "models": [
+    {
+      "id": "<synthetic>",
+      "note": "Claude Code writes this placeholder for locally generated assistant messages that never reached the API; its usage is always zero.",
+      "rates": [
+        {
+          "effective_from": null,
+          "effective_until": null,
+          "speeds": {
+            "standard": {
+              "input_usd_per_mtok": "0",
+              "output_usd_per_mtok": "0"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "claude-fable-5",
+      "rates": [
+        {
+          "effective_from": null,
+          "effective_until": null,
+          "speeds": {
+            "standard": {
+              "input_usd_per_mtok": "10",
+              "output_usd_per_mtok": "50"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "claude-mythos-5",
+      "rates": [
+        {
+          "effective_from": null,
+          "effective_until": null,
+          "speeds": {
+            "standard": {
+              "input_usd_per_mtok": "10",
+              "output_usd_per_mtok": "50"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-5",
+      "rates": [
+        {
+          "effective_from": null,
+          "effective_until": null,
+          "speeds": {
+            "standard": {
+              "input_usd_per_mtok": "5",
+              "output_usd_per_mtok": "25"
+            },
+            "fast": {
+              "input_usd_per_mtok": "10",
+              "output_usd_per_mtok": "50"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-4-8",
+      "rates": [
+        {
+          "effective_from": null,
+          "effective_until": null,
+          "speeds": {
+            "standard": {
+              "input_usd_per_mtok": "5",
+              "output_usd_per_mtok": "25"
+            },
+            "fast": {
+              "input_usd_per_mtok": "10",
+              "output_usd_per_mtok": "50"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-4-7",
+      "rates": [
+        {
+          "effective_from": null,
+          "effective_until": null,
+          "speeds": {
+            "standard": {
+              "input_usd_per_mtok": "5",
+              "output_usd_per_mtok": "25"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-4-6",
+      "rates": [
+        {
+          "effective_from": null,
+          "effective_until": null,
+          "speeds": {
+            "standard": {
+              "input_usd_per_mtok": "5",
+              "output_usd_per_mtok": "25"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "claude-sonnet-5",
+      "rates": [
+        {
+          "effective_from": null,
+          "effective_until": "2026-08-31",
+          "speeds": {
+            "standard": {
+              "input_usd_per_mtok": "2",
+              "output_usd_per_mtok": "10"
+            }
+          }
+        },
+        {
+          "effective_from": "2026-09-01",
+          "effective_until": null,
+          "speeds": {
+            "standard": {
+              "input_usd_per_mtok": "3",
+              "output_usd_per_mtok": "15"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "claude-sonnet-4-6",
+      "rates": [
+        {
+          "effective_from": null,
+          "effective_until": null,
+          "speeds": {
+            "standard": {
+              "input_usd_per_mtok": "3",
+              "output_usd_per_mtok": "15"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "aliases": ["claude-haiku-4-5-20251001"],
+      "rates": [
+        {
+          "effective_from": null,
+          "effective_until": null,
+          "speeds": {
+            "standard": {
+              "input_usd_per_mtok": "1",
+              "output_usd_per_mtok": "5"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -31,6 +31,8 @@ trajectory.
 | `docs/README.md`                 | The canonical thesis index                                            |
 | `docs/<thesis>/`                 | Developed arguments, cases, and applications                          |
 | `evals/`                         | Comparative evaluation method and longitudinal public cases           |
+| `ledger/`                        | Token-spend accounting, its rate card, and reporting commands         |
+| `ledger/AGENTS.md`               | Instructions for editing the ledger, its rate card, and its proof     |
 | `playbooks/README.md`            | Playbook selection, origin, and evidence status                        |
 | `playbooks/improve-harness.md`   | One bounded baseline-to-rerun intervention loop                        |
 | `playbooks/repository-review.md` | Repository-scale assessment and readiness findings                    |
@@ -59,3 +61,6 @@ trajectory.
    decisions, not when an agent repeats its terminology.
 6. **Keep the bundle proportional.** This documentation corpus does not need a
    build system or dependency graph merely to validate its own links and data.
+7. **Own the numbers a claim rests on.** Repository-authored measurement, such as
+   the token ledger, reads prices and vocabulary from committed data and reports
+   what it could not price rather than implying zero.
