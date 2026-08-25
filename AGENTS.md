@@ -23,6 +23,8 @@ follow [`docs/AGENTS.md`](docs/AGENTS.md) for public prose and
   beginning the review.
 - To make a comparative, causal, or longitudinal claim, read
   [`evals/README.md`](evals/README.md) before running conditions.
+- To account for what a run or a period of agent work cost, read
+  [`ledger/README.md`](ledger/README.md) before summing usage logs by hand.
 
 For other target-specific work, do not preload application guides or the thesis
 corpus; use the unresolved-decision routing below.
